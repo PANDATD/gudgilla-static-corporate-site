@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Gudgila Industries | Turmeric Exporter to GCC</title>
+    <meta
+      name="description"
+      content="Technologically advanced turmeric exporter from India to GCC countries."
+    />
+    <link rel="canonical" href="http://127.0.0.1:10000/markets" />
+
+    <!-- Tailwind CSS (v4 Alpha/Beta via CDN as requested) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style type="text/tailwindcss">
+      /* =========================================================
+             GLOBAL THEME TOKENS
+             ========================================================= */
+      @theme {
+        --font-sans:
+          "Outfit", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+        --color-nature-green-50: #f0fdf4;
+        --color-nature-green-100: #dcfce7;
+        --color-nature-green-600: #16a34a;
+        --color-nature-green-800: #166534;
+        --color-nature-green-900: #14532d;
+        --color-chocolate: #d75e2f;
+
+        --color-turmeric-gold-400: #facc15;
+        --color-turmeric-gold-500: #eab308;
+        --color-turmeric-gold-600: #ca8a04;
+
+        --color-earth-brown-800: #3f2e3e;
+        --color-earth-brown-900: #2a1b2a;
+      }
+
+      body {
+        @apply font-sans h-full bg-stone-50 text-stone-800 antialiased;
+      }
+
+      ::selection {
+        @apply bg-turmeric-gold-500 text-nature-green-900;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        @apply font-bold tracking-tight text-stone-900;
+      }
+
+      .container {
+        @apply mx-auto max-w-7xl px-4;
+      }
+
+      .btn-primary {
+        @apply bg-turmeric-gold-500 hover:bg-turmeric-gold-600 text-white py-2 px-4 rounded;
+      }
+
+      .btn-secondary {
+        @apply bg-nature-green-600 hover:bg-nature-green-800 text-white py-2 px-4 rounded;
+      }
+
+      .text-primary {
+        @apply text-turmeric-gold-500;
+      }
+
+      .text-secondary {
+        @apply text-nature-green-600;
+      }
+
+      .text-muted {
+        @apply text-earth-brown-800;
+      }
+
+      footer {
+        @apply bg-earth-brown-900 text-stone-50 py-6;
+      }
+    </style>
+  </head>
+
+  <body class="flex flex-col min-h-screen">
+    <!-- Site Header -->
+    <header
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-stone-100 transition-all duration-300"
+      id="siteHeader"
+    >
+      <div class="container">
+        <div class="flex items-center justify-between h-20">
+          <!-- Brand -->
+          <a
+            href="/index.html"
+            class="flex items-center gap-3 shrink-0"
+            aria-label="Gudgila Industries Home"
+          >
+            <img
+              src="/assets/images/home/logo.png"
+              alt="Gudgila Industries Logo"
+              class="h-12 max-h-12 w-auto object-contain bg-white px-1"
+              style="min-width: 140px"
+            />
+          </a>
+
+          <!-- Mobile Toggle -->
+          <button
+            class="lg:hidden p-2 text-stone-600 hover:text-nature-green-800 focus:outline-none"
+            id="mobileMenuToggle"
+            aria-label="Toggle navigation"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+
+          <!-- Navigation (Desktop) -->
+          <nav class="hidden lg:flex items-center gap-8">
+            <a
+              class="text-sm font-medium text-stone-600 hover:text-nature-green-700 transition-colors"
+              href="/pages/about.html"
+              >About</a
+            >
+            <a
+              class="text-sm font-medium text-stone-600 hover:text-nature-green-700 transition-colors"
+              href="/pages/expertise.html"
+              >Expertise</a
+            >
+            <a
+              class="text-sm font-medium text-stone-600 hover:text-nature-green-700 transition-colors"
+              href="/pages/quality.html"
+              >Quality</a
+            >
+            <a
+              class="text-sm font-medium text-stone-600 hover:text-nature-green-700 transition-colors"
+              href="/pages/products/turmeric.html"
+              >Products</a
+            >
+            <a
+              class="text-sm font-medium text-stone-600 hover:text-nature-green-700 transition-colors"
+              href="/pages/markets.html"
+              >Markets</a
+            >
+            <a
+              class="text-sm font-medium text-stone-600 hover:text-nature-green-700 transition-colors"
+              href="/pages/blog/index.html"
+              >Insights</a
+            >
+            <a
+              class="text-sm font-medium text-stone-600 hover:text-nature-green-700 transition-colors"
+              href="/pages/contact.html"
+              >Contact</a
+            >
+
+            <a
+              href="/pages/rfq.html"
+              class="inline-block px-8 py-4 bg-turmeric-gold-500 hover:bg-chocolate text-white font-semibold rounded-full shadow-md transition"
+            >
+              Request Quote
+            </a>
+          </nav>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <div
+        class="hidden lg:hidden bg-white border-t border-stone-100"
+        id="mobileMenu"
+      >
+        <div class="container py-4 space-y-2">
+          <a
+            class="block px-4 py-2 text-stone-600 hover:bg-nature-green-50 hover:text-nature-green-800 rounded-lg"
+            href="/pages/about.html"
+            >About</a
+          >
+          <a
+            class="block px-4 py-2 text-stone-600 hover:bg-nature-green-50 hover:text-nature-green-800 rounded-lg"
+            href="/pages/expertise.html"
+            >Expertise</a
+          >
+          <a
+            class="block px-4 py-2 text-stone-600 hover:bg-nature-green-50 hover:text-nature-green-800 rounded-lg"
+            href="/pages/quality.html"
+            >Quality</a
+          >
+          <a
+            class="block px-4 py-2 text-stone-600 hover:bg-nature-green-50 hover:text-nature-green-800 rounded-lg"
+            href="/pages/products/turmeric.html"
+            >Products</a
+          >
+          <a
+            class="block px-4 py-2 text-stone-600 hover:bg-nature-green-50 hover:text-nature-green-800 rounded-lg"
+            href="/pages/markets.html"
+            >Markets</a
+          >
+          <a
+            class="block px-4 py-2 text-stone-600 hover:bg-nature-green-50 hover:text-nature-green-800 rounded-lg"
+            href="/pages/blog/index.html"
+            >Insights</a
+          >
+          <a
+            class="block px-4 py-2 text-stone-600 hover:bg-nature-green-50 hover:text-nature-green-800 rounded-lg"
+            href="/pages/contact.html"
+            >Contact</a
+          >
+
+          <div class="pt-2">
+            <a
+              href="/pages/rfq.html"
+              class="block text-center w-full px-5 py-3 bg-turmeric-gold-500 hover:bg-chocolate text-white font-semibold rounded-lg"
+            >
+              Request Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breadcrumbs (OVERRIDABLE SAFELY) -->
+
+    <nav
+      class="bg-stone-100 py-3 border-b border-stone-200"
+      aria-label="Breadcrumb"
+    >
+      <div class="container">
+        <ol class="flex items-center space-x-2 text-sm text-stone-600">
+          <!-- Home -->
+          <li>
+            <a
+              href="/index.html"
+              class="hover:text-chocolate transition-colors"
+            >
+              Home
+            </a>
+          </li>
+
+          <!-- Separator -->
+          <li><span class="text-stone-400">/</span></li>
+
+          <!-- Dynamic crumbs -->
+
+          <li class="font-medium text-chocolate" aria-current="page">
+            Markets
+          </li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="content" role="main" class="flex-grow">
+      <section class="py-16 md:py-24">
+        <div class="container">
+          <!-- =========================================
+         Page Header
+    ========================================== -->
+          <div class="max-w-3xl mb-16">
+            <h1
+              class="text-4xl md:text-5xl font-bold text-nature-green-900 mb-6"
+            >
+              Export Markets
+            </h1>
+            <p class="text-xl text-stone-600 leading-relaxed">
+              Gudgila Industries supplies export-grade turmeric to select
+              international markets, with primary operational focus on Gulf
+              Cooperation Council (GCC) countries.
+            </p>
+          </div>
+
+          <!-- =========================================
+         GCC Focus
+    ========================================== -->
+          <div class="mb-12">
+            <h2 class="text-3xl font-bold text-nature-green-900 mb-4">
+              Primary Focus: GCC
+            </h2>
+            <p class="text-lg text-stone-600 max-w-2xl">
+              Our market approach prioritises regulatory familiarity, logistics
+              predictability, and documentation alignment. GCC countries form
+              our core export region.
+            </p>
+          </div>
+
+          <!-- =========================================
+         Market Cards
+    ========================================== -->
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
+            <!-- United Arab Emirates -->
+            <div
+              class="bg-white p-6 rounded-xl border border-stone-200 hover:border-nature-green-200 shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-xl"
+                >
+                  🇦🇪
+                </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5 text-stone-300 group-hover:text-nature-green-600 transition-colors"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-nature-green-900 mb-2">
+                United Arab Emirates
+              </h3>
+              <p
+                class="text-sm text-stone-600 mb-4 leading-relaxed line-clamp-3"
+              >
+                A major re-export and consumption hub requiring disciplined
+                documentation and consistent quality parameters.
+              </p>
+              <a
+                href="/markets/uae"
+                class="text-sm font-semibold text-nature-green-700 hover:text-nature-green-900"
+              >
+                View Market Details
+              </a>
+            </div>
+
+            <!-- Saudi Arabia -->
+            <div
+              class="bg-white p-6 rounded-xl border border-stone-200 hover:border-nature-green-200 shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-xl"
+                >
+                  🇸🇦
+                </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5 text-stone-300 group-hover:text-nature-green-600 transition-colors"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-nature-green-900 mb-2">
+                Saudi Arabia
+              </h3>
+              <p
+                class="text-sm text-stone-600 mb-4 leading-relaxed line-clamp-3"
+              >
+                A high-volume market with defined import procedures and growing
+                demand for compliant spice imports.
+              </p>
+              <a
+                href="/markets/saudi-arabia"
+                class="text-sm font-semibold text-nature-green-700 hover:text-nature-green-900"
+              >
+                View Market Details
+              </a>
+            </div>
+
+            <!-- Qatar -->
+            <div
+              class="bg-white p-6 rounded-xl border border-stone-200 hover:border-nature-green-200 shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-xl"
+                >
+                  🇶🇦
+                </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5 text-stone-300 group-hover:text-nature-green-600 transition-colors"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-nature-green-900 mb-2">
+                Qatar
+              </h3>
+              <p
+                class="text-sm text-stone-600 mb-4 leading-relaxed line-clamp-3"
+              >
+                A quality-sensitive market where supplier reliability and
+                documentation clarity are critical.
+              </p>
+              <a
+                href="/markets/qatar"
+                class="text-sm font-semibold text-nature-green-700 hover:text-nature-green-900"
+              >
+                View Market Details
+              </a>
+            </div>
+
+            <!-- Oman -->
+            <div
+              class="bg-white p-6 rounded-xl border border-stone-200 hover:border-nature-green-200 shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-xl"
+                >
+                  🇴🇲
+                </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5 text-stone-300 group-hover:text-nature-green-600 transition-colors"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-nature-green-900 mb-2">Oman</h3>
+              <p
+                class="text-sm text-stone-600 mb-4 leading-relaxed line-clamp-3"
+              >
+                A stable import market valuing predictable shipments and
+                consistent product handling.
+              </p>
+              <a
+                href="/markets/oman"
+                class="text-sm font-semibold text-nature-green-700 hover:text-nature-green-900"
+              >
+                View Market Details
+              </a>
+            </div>
+
+            <!-- Kuwait -->
+            <div
+              class="bg-white p-6 rounded-xl border border-stone-200 hover:border-nature-green-200 shadow-sm hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 group"
+            >
+              <div class="flex items-center justify-between mb-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-stone-100 flex items-center justify-center text-xl"
+                >
+                  🇰🇼
+                </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5 text-stone-300 group-hover:text-nature-green-600 transition-colors"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+              <h3 class="text-lg font-bold text-nature-green-900 mb-2">
+                Kuwait
+              </h3>
+              <p
+                class="text-sm text-stone-600 mb-4 leading-relaxed line-clamp-3"
+              >
+                A focused market with defined documentation and packaging
+                expectations.
+              </p>
+              <a
+                href="/markets/kuwait"
+                class="text-sm font-semibold text-nature-green-700 hover:text-nature-green-900"
+              >
+                View Market Details
+              </a>
+            </div>
+          </div>
+
+          <!-- =========================================
+         Beyond GCC (Controlled Expansion)
+    ========================================== -->
+          <div
+            class="bg-stone-50 rounded-2xl p-8 border border-stone-200 hover:bg-white hover:shadow-md transition-all duration-300"
+          >
+            <h2 class="text-2xl font-bold text-nature-green-900 mb-3">
+              Other Markets
+            </h2>
+            <p class="text-stone-600">
+              Enquiries from non-GCC markets are evaluated on a case-by-case
+              basis, considering regulatory feasibility and logistics alignment.
+            </p>
+          </div>
+          <div class="bg-white rounded-2xl p-8 border border-stone-200 mt-12">
+            <h2 class="text-2xl font-bold text-nature-green-900 mb-3">
+              Regulatory & Import Compliance
+            </h2>
+            <p class="text-stone-600 leading-relaxed">
+              Import regulations, documentation requirements, and product
+              specifications vary by country and are subject to change. Final
+              compliance is determined by destination-market authorities and
+              confirmed during commercial alignment.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Primary CTA -->
+
+    <section class="py-16 bg-stone-50 border-t border-stone-200">
+      <div class="container max-w-6xl mx-auto px-4">
+        <div class="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
+          <!-- Text -->
+          <div class="lg:w-2/3 text-center lg:text-left">
+            <h2
+              class="text-3xl md:text-4xl font-bold text-nature-green-900 mb-3"
+            >
+              Looking for a reliable turmeric export partner?
+            </h2>
+            <p
+              class="text-lg text-stone-600 leading-relaxed max-w-2xl mx-auto lg:mx-0"
+            >
+              Share your requirement and receive specifications, pricing, and
+              compliance details tailored to your market.
+            </p>
+          </div>
+
+          <!-- Action -->
+          <div class="lg:w-1/3 flex justify-center lg:justify-end w-full">
+            <a
+              href="/pages/rfq.html"
+              class="inline-block px-8 py-4 bg-turmeric-gold-500 hover:bg-chocolate text-white font-bold rounded-full transition-transform transform hover:-translate-y-1 shadow-lg active:scale-95"
+            >
+              Request a Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-earth-brown-900 text-stone-300 py-16">
+      <div class="container">
+        <!-- Upper Footer -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+          <!-- About -->
+          <div class="space-y-4">
+            <a
+              href="/index.html"
+              class="flex items-center gap-3 shrink-0"
+              aria-label="Gudgila Industries Home"
+            >
+              <img
+                src="/assets/images/home/logo.png"
+                alt="Gudgila Industries Logo"
+                class="h-12 max-h-12 w-auto object-contain bg-white px-1"
+                style="min-width: 140px"
+              />
+            </a>
+            <p class="text-stone-400 text-sm leading-relaxed max-w-xs">
+              Export-oriented agricultural supplier focused on consistency,
+              quality alignment, and long-term international trade
+              relationships.
+            </p>
+          </div>
+
+          <!-- Company -->
+          <div class="space-y-4">
+            <span class="text-white text-lg font-bold">Company</span>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a
+                  href="/pages/about.html"
+                  class="hover:text-turmeric-gold-500 transition-colors"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/pages/expertise.html"
+                  class="hover:text-turmeric-gold-500 transition-colors"
+                  >Expertise</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/pages/quality.html"
+                  class="hover:text-turmeric-gold-500 transition-colors"
+                  >Quality</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/pages/contact.html"
+                  class="hover:text-turmeric-gold-500 transition-colors"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Products -->
+          <div class="space-y-4">
+            <span class="text-white text-lg font-bold">Products & Markets</span>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a
+                  href="/pages/products/turmeric.html"
+                  class="hover:text-turmeric-gold-500 transition-colors"
+                  >Products</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/products/turmeric"
+                  class="hover:text-turmeric-gold-500 transition-colors"
+                  >Turmeric</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/pages/markets.html"
+                  class="hover:text-turmeric-gold-500 transition-colors"
+                  >Markets</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Lower Footer -->
+        <div
+          class="pt-8 border-t border-earth-brown-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-stone-500"
+        >
+          <div>© 2026 Gudgila Industries. All rights reserved.</div>
+
+          <div class="flex gap-6">
+            <a
+              href="/pages/privacy-policy.html"
+              class="hover:text-stone-300 transition-colors"
+              >Privacy Policy</a
+            >
+            <a
+              href="/pages/terms-and-conditions.html"
+              class="hover:text-stone-300 transition-colors"
+              >Terms and Conditions</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/assets/js/main.js" defer></script>
+  </body>
+</html>
